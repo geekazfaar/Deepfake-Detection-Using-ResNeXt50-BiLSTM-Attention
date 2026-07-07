@@ -180,18 +180,3 @@ Additional optimizations:
 
 ---
 
-## Authors
-
-* Azfaar Khan
-* Zahid Zubair
-* Md Anas
-
-Department of Computer Science & Engineering
-
-Sant Longowal Institute of Engineering and Technology (SLIET), Punjab
-
----
-
-## License
-
-This project is intended for academic and research purposes.
